@@ -1,0 +1,26 @@
+[
+  {
+    "id": "adobo",
+    "name": "Chicken Adobo",
+    "category": "Ulam",
+    "price_centavos": 5500,
+    "image": null,
+    "active": true
+  },
+  {
+    "id": "steamed",
+    "name": "Steamed Rice",
+    "category": "Rice",
+    "price_centavos": 1500,
+    "image": null,
+    "active": true
+  },
+  {
+    "id": "chips",
+    "name": "Assorted Chips",
+    "category": "Add-ons",
+    "price_centavos": 1000,
+    "image": null,
+    "active": true
+  }
+]
